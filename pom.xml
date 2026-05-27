@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>co.edu.poli</groupId>
-	<artifactId>examplegraphql</artifactId>
+	<artifactId>graphql-paula</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>examplegraphql</name>
+	<name>graphql-paula</name>
 	<description>Demo project for Spring Boot</description>
 	<url/>
 	<licenses>
@@ -52,8 +52,8 @@
 
 
 <dependency>
-    <groupId>org.postgresql</groupId>
-    <artifactId>postgresql</artifactId>
+    <groupId>com.mysql</groupId>
+    <artifactId>mysql-connector-j</artifactId>
     <scope>runtime</scope>
 </dependency>
 
